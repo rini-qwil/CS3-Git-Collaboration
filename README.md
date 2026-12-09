@@ -7,11 +7,15 @@ This project aims to enhance our skills in navigating IDEs like VSCode while all
 The code asks the user for their name and prints a personalized welcome message.
 
 ## Student Information
-*Contributor 1:* Renee Quiel P. Preña
-*Contributor 2:* Jacob Renzo Fortuno
-*Section*: 9 - Magnesium
-*School Year*: A.Y. 2026 - 2027
+**Contributor 1:** Renee Quiel P. Preña
+
+**Contributor 2:** Jacob Renzo Fortuno
+
+**Section:** 9 - Magnesium
+
+**School Year:** A.Y. 2026 - 2027
 
 ## Contributions
-*Developer A:* Renee Quiel P. Preña
-*Developer B:* Jacob Renzo Fortuno
+**Developer A:** Renee Quiel P. Preña
+
+**Developer B:** Jacob Renzo Fortuno
